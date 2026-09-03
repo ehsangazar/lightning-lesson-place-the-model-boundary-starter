@@ -1,0 +1,11 @@
+{
+  "key": "B.c15",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "WRONG_ITEM",
+    "evidence": [
+      "Wrong product, wrong name on the slip"
+    ]
+  }
+}

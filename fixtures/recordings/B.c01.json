@@ -1,0 +1,11 @@
+{
+  "key": "B.c01",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "LATE_DELIVERY",
+    "evidence": [
+      "it finally showed up four days late"
+    ]
+  }
+}

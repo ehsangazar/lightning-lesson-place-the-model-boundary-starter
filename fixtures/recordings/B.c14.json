@@ -1,0 +1,11 @@
+{
+  "key": "B.c14",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "WRONG_ITEM",
+    "evidence": [
+      "This is not what I ordered"
+    ]
+  }
+}

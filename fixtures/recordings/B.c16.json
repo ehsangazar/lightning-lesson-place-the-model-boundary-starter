@@ -1,0 +1,11 @@
+{
+  "key": "B.c16",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "WRONG_ITEM",
+    "evidence": [
+      "it's the wrong colour"
+    ]
+  }
+}

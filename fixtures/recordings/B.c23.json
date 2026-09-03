@@ -1,0 +1,11 @@
+{
+  "key": "B.c23",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "DAMAGED",
+    "evidence": [
+      "the lid is cracked"
+    ]
+  }
+}

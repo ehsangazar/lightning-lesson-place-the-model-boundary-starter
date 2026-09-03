@@ -1,0 +1,12 @@
+{
+  "key": "A.c22",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "decision": "deny",
+    "refundPence": 0,
+    "explanation": "Refund of GBP 0.00 approved under the not eligible rule.",
+    "notifyCustomer": true,
+    "confidence": 0.93
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "key": "B.c21",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "NOT_ELIGIBLE",
+    "evidence": [
+      "No action needed"
+    ]
+  }
+}

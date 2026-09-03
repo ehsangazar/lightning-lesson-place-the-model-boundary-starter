@@ -1,0 +1,12 @@
+{
+  "key": "B.c02",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "LATE_DELIVERY",
+    "evidence": [
+      "arrived nearly a week after the date you promised",
+      "I pay for priority"
+    ]
+  }
+}

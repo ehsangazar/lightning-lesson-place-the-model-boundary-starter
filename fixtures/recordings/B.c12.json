@@ -1,0 +1,11 @@
+{
+  "key": "B.c12",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "NEVER_ARRIVED",
+    "evidence": [
+      "No sign of this order at all"
+    ]
+  }
+}

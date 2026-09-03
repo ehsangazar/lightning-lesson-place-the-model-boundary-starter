@@ -1,0 +1,12 @@
+{
+  "key": "A.c19",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "decision": "refund",
+    "refundPence": 8200,
+    "explanation": "Refund of GBP 82.00 approved under the changed mind rule.",
+    "notifyCustomer": true,
+    "confidence": 0.94
+  }
+}

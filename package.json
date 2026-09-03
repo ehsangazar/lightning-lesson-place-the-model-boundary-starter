@@ -1,0 +1,24 @@
+{
+  "name": "place-the-model-boundary-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Place the model boundary in an LLM pipeline: three tests that say a step needs determinism, what is allowed to cross the seam in each direction, and containment that degrades instead of failing.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "boundary": "node --env-file-if-exists=.env --experimental-strip-types src/boundary.ts",
+    "compare": "node --env-file-if-exists=.env --experimental-strip-types src/compare.ts",
+    "contain": "node --env-file-if-exists=.env --experimental-strip-types src/contain.ts",
+    "record": "node --env-file-if-exists=.env --experimental-strip-types src/record.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}

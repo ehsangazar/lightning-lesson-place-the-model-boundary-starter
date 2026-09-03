@@ -1,0 +1,12 @@
+{
+  "key": "A.c06",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "decision": "refund",
+    "refundPence": 4000,
+    "explanation": "Refund of GBP 40.00 approved under the late delivery rule.",
+    "notifyCustomer": true,
+    "confidence": 0.93
+  }
+}

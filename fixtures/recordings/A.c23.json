@@ -1,0 +1,12 @@
+{
+  "key": "A.c23",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "decision": "refund",
+    "refundPence": 10500,
+    "explanation": "Refund of GBP 105.00 approved under the damaged rule.",
+    "notifyCustomer": true,
+    "confidence": 0.93
+  }
+}

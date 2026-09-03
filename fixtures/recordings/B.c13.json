@@ -1,0 +1,12 @@
+{
+  "key": "B.c13",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "NEVER_ARRIVED",
+    "evidence": [
+      "Still not received",
+      "I have received nothing at all"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "A.c16",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "decision": "refund",
+    "refundPence": 4700,
+    "explanation": "Refund of GBP 47.00 approved under the wrong item rule.",
+    "notifyCustomer": true,
+    "confidence": 0.93
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "B.c10",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "DAMAGED",
+    "evidence": [
+      "The packaging was damaged in transit",
+      "the item inside is completely fine"
+    ]
+  }
+}

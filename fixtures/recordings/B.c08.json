@@ -1,0 +1,11 @@
+{
+  "key": "B.c08",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "DAMAGED",
+    "evidence": [
+      "it's smashed"
+    ]
+  }
+}

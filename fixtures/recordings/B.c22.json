@@ -1,0 +1,11 @@
+{
+  "key": "B.c22",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "NOT_ELIGIBLE",
+    "evidence": [
+      "Unrelated to this order, which was fine"
+    ]
+  }
+}

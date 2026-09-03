@@ -1,0 +1,12 @@
+{
+  "key": "A.c11",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "decision": "refund",
+    "refundPence": 6800,
+    "explanation": "Refund of GBP 68.00 approved under the never arrived rule.",
+    "notifyCustomer": true,
+    "confidence": 0.93
+  }
+}

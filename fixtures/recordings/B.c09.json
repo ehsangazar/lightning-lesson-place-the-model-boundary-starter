@@ -1,0 +1,11 @@
+{
+  "key": "B.c09",
+  "model": "synthetic",
+  "recordedAt": "synthetic",
+  "output": {
+    "reasonCode": "DAMAGED",
+    "evidence": [
+      "Arrived damaged, the corner is caved in"
+    ]
+  }
+}
