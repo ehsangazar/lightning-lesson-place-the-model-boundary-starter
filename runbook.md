@@ -310,15 +310,15 @@ found on the wrong side. I read every one."
 
 ## Priority cut ladder
 
-Notes budget about 41.5 minutes into a 30-minute slot, so roughly 11 minutes get
-cut live. **Decide which 11 before you start.**
+Notes budget about 42 minutes into a 30-minute slot, so roughly 12 minutes get
+cut live. **Decide which 12 before you start.**
 
 | Leaving | Should be at |
 |---|---|
 | Slide 4 | minute 6 |
 | Slide 6 | minute 11 |
 | Slide 9 (the break) | minute 19 |
-| Slide 12 | minute 23.5 |
+| Slide 12 | minute 24 |
 | Slide 14 (the takeaway) | minute 28.5 |
 | Done | minute 30 |
 
