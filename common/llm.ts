@@ -99,6 +99,7 @@ async function callLive(
     );
   }
   const base = process.env.LLM_BASE_URL ?? "https://api.openai.com/v1";
+  const model = opts.model ?? process.env.LLM_MODEL ?? "gpt-6-luna";
   const res = await fetch(`${base}/chat/completions`, {
     method: "POST",
     headers: {
@@ -106,8 +107,10 @@ async function callLive(
       authorization: `Bearer ${key}`,
     },
     body: JSON.stringify({
-      model: opts.model ?? process.env.LLM_MODEL ?? "gpt-4o-mini",
+      model,
       temperature: opts.temperature ?? 0,
+      // These models only accept a custom temperature with reasoning off.
+      ...(/gpt-(6-luna|5\.4-mini)$/.test(model) ? { reasoning_effort: "none" } : {}),
       messages,
       ...(responseFormat ? { response_format: responseFormat } : {}),
     }),

@@ -30,7 +30,7 @@ if (mode() !== "live") {
   process.exit(2);
 }
 
-const model = process.env.LLM_MODEL ?? "gpt-4o-mini";
+const model = process.env.LLM_MODEL ?? "gpt-6-luna";
 await mkdir(OUT, { recursive: true });
 
 // Imported lazily so the offline path never loads the live client at all.
